@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+_reference/
+
+# session data, OAuth tokens, sync keys - never upload
+session.json
+*.session
+login_pending.json*
+*.key
+*.json.bak
